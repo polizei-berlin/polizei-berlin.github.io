@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17324b">
+  <meta name="description" content="Unabhängige Übersicht zu Internetwache, Notruf, Service, Karriere und einem nachladbaren A–Z-Verzeichnis der Polizei Berlin. Betreiber: J. Müller.">
+  <title>Berlin Linkkompass – wichtige Polizei-Berlin-Links | J. Müller</title>
+
+  <!-- Für echte Link-Vorschauen nach dem GitHub-Pages-Deploy DEIN-NUTZERNAME ersetzen. Details stehen in README.md. -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:site_name" content="Berlin Linkkompass">
+  <meta property="og:title" content="Berlin Linkkompass – wichtige Polizei-Berlin-Links">
+  <meta property="og:description" content="Unabhängige Übersicht zu Internetwache, Notruf, Karriere und 298 weiteren A–Z-Links der Polizei Berlin.">
+  <meta property="og:url" content="https://DEIN-NUTZERNAME.github.io/polizei-berlin-linkkompass/">
+  <meta property="og:image" content="https://DEIN-NUTZERNAME.github.io/polizei-berlin-linkkompass/social-preview.png">
+  <meta property="og:image:secure_url" content="https://DEIN-NUTZERNAME.github.io/polizei-berlin-linkkompass/social-preview.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Berlin Linkkompass: unabhängige Linksammlung zu offiziellen Angeboten der Polizei Berlin">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Berlin Linkkompass – wichtige Polizei-Berlin-Links">
+  <meta name="twitter:description" content="Unabhängige Übersicht zu Internetwache, Notruf, Karriere und 298 weiteren A–Z-Links der Polizei Berlin.">
+  <meta name="twitter:image" content="https://DEIN-NUTZERNAME.github.io/polizei-berlin-linkkompass/social-preview.png">
+
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #17324b;
+      --navy-2: #234764;
+      --blue: #35627f;
+      --red: #bd3038;
+      --red-dark: #9f2630;
+      --ink: #1d2b39;
+      --muted: #5e6d7b;
+      --soft-muted: #788694;
+      --paper: #f4f6f7;
+      --line: #d9e0e5;
+      --surface: #fff;
+      --green: #2f6b54;
+      --gold: #e4c57e;
+      --shadow: 0 12px 32px rgba(22, 43, 62, .08);
+      --max: 1160px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 95px; }
+    body {
+      margin: 0; color: var(--ink); background: #fff;
+      font: 16px/1.58 Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+    }
+    a { color: inherit; }
+    button, input { font: inherit; }
+    button { color: inherit; }
+    .container { width: min(var(--max), calc(100% - 40px)); margin-inline: auto; }
+    .icon-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+    .icon { display: block; width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .icon--solid, .solid { fill: currentColor; stroke: none; }
+    :focus-visible { outline: 3px solid #d7aa53; outline-offset: 3px; }
+    .skip-link { position: fixed; z-index: 100; top: 10px; left: 10px; padding: 10px 14px; border-radius: 8px; color: var(--navy); background: #fff; box-shadow: var(--shadow); font-weight: 800; transform: translateY(-160%); }
+    .skip-link:focus { transform: translateY(0); }
+
+    .topline { color: #eaf0f3; background: var(--navy); font-size: .73rem; }
+    .topline-inner { min-height: 36px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .topline-label { display: flex; align-items: center; gap: 9px; letter-spacing: .055em; }
+    .topline-label::before { content: ""; width: 7px; height: 7px; flex: 0 0 auto; border-radius: 50%; background: var(--gold); }
+    .topline a { color: #fff; font-weight: 750; text-decoration: underline; text-underline-offset: 3px; }
+    .site-header { position: sticky; z-index: 50; top: 0; border-bottom: 1px solid #e2e7ea; background: rgba(255,255,255,.96); backdrop-filter: blur(12px); }
+    .header-inner { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 11px; text-decoration: none; }
+    .brand-mark { position: relative; width: 42px; height: 42px; display: grid; place-items: center; overflow: hidden; border-radius: 9px; color: #fff; background: var(--navy); font-size: .83rem; font-weight: 900; letter-spacing: -.06em; }
+    .brand-mark::after { position: absolute; right: -3px; bottom: 7px; width: 19px; height: 3px; background: var(--red); content: ""; transform: rotate(-45deg); }
+    .brand-copy { display: grid; line-height: 1.12; }
+    .brand-copy strong { color: var(--navy); font-size: .9rem; letter-spacing: .085em; }
+    .brand-copy small { margin-top: 5px; color: var(--soft-muted); font-size: .62rem; font-weight: 750; letter-spacing: .11em; text-transform: uppercase; }
+    .main-nav { display: flex; align-items: center; gap: clamp(13px, 2.2vw, 28px); }
+    .main-nav a { color: #4c5c6b; font-size: .83rem; font-weight: 700; text-decoration: none; }
+    .main-nav a:hover { color: var(--red-dark); }
+    .header-actions { display: flex; align-items: center; gap: 8px; }
+    .button { min-height: 42px; display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 9px 14px; border: 1px solid transparent; border-radius: 6px; font-size: .81rem; font-weight: 800; text-decoration: none; cursor: pointer; transition: background .16s ease, color .16s ease, border-color .16s ease, transform .16s ease; }
+    .button:hover { transform: translateY(-1px); }
+    .button .icon { width: 17px; height: 17px; }
+    .button--red { color: #fff; background: var(--red); }
+    .button--red:hover { background: var(--red-dark); }
+    .button--outline { color: var(--navy); border-color: #bcc9d2; background: #fff; }
+    .button--outline:hover { border-color: var(--navy); background: #f6f8f9; }
+    .button--navy { color: #fff; background: var(--navy); }
+    .button--navy:hover { background: #0f263a; }
+    .button--light { color: var(--navy); border-color: rgba(255,255,255,.35); background: #fff; }
+    .button--light:hover { background: #f1f4f6; }
+    .menu-toggle { display: none; min-height: 40px; align-items: center; gap: 7px; padding: 8px 10px; border: 1px solid #d4dde3; border-radius: 6px; background: #fff; font-size: .78rem; font-weight: 800; cursor: pointer; }
+    .menu-toggle .icon { width: 18px; height: 18px; }
+    .share-status { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+    .disclaimer { display: flex; align-items: center; gap: 10px; padding: 11px 15px; border: 1px solid #edc8ca; border-left: 4px solid var(--red); color: #573b3e; background: #fff8f7; font-size: .79rem; }
+    .disclaimer .icon { flex: 0 0 auto; color: var(--red-dark); width: 18px; height: 18px; }
+    .disclaimer strong { color: #422c2e; }
+    .disclaimer-wrap { padding: 16px 0 0; }
+
+    .hero { padding: 45px 0 52px; background: linear-gradient(180deg, #f5f7f8 0%, #fff 100%); border-bottom: 1px solid #e6eaed; }
+    .breadcrumb { margin: 0 0 22px; color: #778491; font-size: .72rem; }
+    .hero-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(300px, .8fr); align-items: center; gap: clamp(34px, 6vw, 78px); }
+    .hero-eyebrow, .section-eyebrow { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 10px; color: var(--red-dark); font-size: .67rem; font-weight: 900; letter-spacing: .13em; text-transform: uppercase; }
+    .hero-eyebrow::before, .section-eyebrow::before { width: 19px; height: 2px; background: var(--red); content: ""; }
+    .hero h1 { max-width: 700px; margin: 0; color: var(--navy); font-size: clamp(2.35rem, 4.8vw, 4rem); font-weight: 790; letter-spacing: -.055em; line-height: 1.06; }
+    .hero h1 span { color: var(--red-dark); }
+    .hero-intro { max-width: 635px; margin: 17px 0 0; color: #586a79; font-size: 1rem; line-height: 1.7; }
+    .hero-buttons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 23px; }
+    .hero-trust { display: flex; flex-wrap: wrap; gap: 9px 18px; margin-top: 21px; color: #637382; font-size: .72rem; }
+    .hero-trust span { display: inline-flex; align-items: center; gap: 7px; }
+    .hero-trust .icon { width: 15px; height: 15px; color: var(--green); }
+    .hero-panel { position: relative; overflow: hidden; min-height: 285px; padding: 25px; border-radius: 9px; color: #fff; background: var(--navy); box-shadow: 0 14px 34px rgba(20,43,62,.12); }
+    .hero-panel::before { position: absolute; right: -34px; bottom: -126px; width: 310px; height: 310px; border: 1px solid rgba(255,255,255,.11); border-radius: 50%; content: ""; }
+    .hero-panel::after { position: absolute; right: 18px; bottom: -90px; width: 230px; height: 230px; border: 1px solid rgba(255,255,255,.11); border-radius: 50%; content: ""; }
+    .panel-top { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 12px; color: #d7e0e7; font-size: .66rem; font-weight: 850; letter-spacing: .12em; text-transform: uppercase; }
+    .emergency-badge { padding: 5px 8px; border-radius: 4px; color: #fff; background: var(--red); letter-spacing: .06em; }
+    .emergency-number { position: relative; z-index: 1; display: flex; align-items: baseline; gap: 15px; margin: 12px 0 1px; }
+    .emergency-number strong { color: #fff; font-size: clamp(4.2rem, 7vw, 6rem); font-weight: 800; letter-spacing: -.08em; line-height: 1; }
+    .emergency-number span { color: #ced9e1; font-size: .85rem; }
+    .hero-panel p { position: relative; z-index: 1; max-width: 305px; margin: 8px 0 16px; color: #d1dae1; font-size: .81rem; }
+    .hero-panel .button { position: relative; z-index: 1; }
+    .panel-foot { position: absolute; z-index: 1; right: 18px; bottom: 15px; color: #aebdc8; font-size: .64rem; }
+    .hero-warning { display: flex; align-items: flex-start; gap: 9px; margin-top: 15px; color: #644346; font-size: .73rem; }
+    .hero-warning .icon { flex: 0 0 auto; width: 16px; height: 16px; margin-top: 2px; color: var(--red); }
+
+    .section { padding: 60px 0; }
+    .section--tint { background: var(--paper); border-block: 1px solid #e5eaed; }
+    .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 25px; margin-bottom: 23px; }
+    .section-heading > div { max-width: 760px; }
+    .section-heading h2 { margin: 0; color: var(--navy); font-size: clamp(1.75rem, 3vw, 2.45rem); letter-spacing: -.045em; line-height: 1.15; }
+    .section-heading p:not(.section-eyebrow) { max-width: 680px; margin: 8px 0 0; color: var(--muted); font-size: .86rem; }
+    .section-eyebrow { margin-bottom: 8px; }
+    .view-all { flex: 0 0 auto; display: inline-flex; align-items: center; gap: 6px; color: var(--red-dark); font-size: .79rem; font-weight: 800; text-decoration: none; }
+    .view-all:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .view-all .icon { width: 15px; height: 15px; }
+    .quick-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px; }
+    .quick-card { position: relative; display: flex; min-height: 198px; flex-direction: column; padding: 20px; border: 1px solid #dce3e7; border-radius: 8px; background: #fff; text-decoration: none; box-shadow: 0 2px 7px rgba(19,39,57,.025); transition: border-color .16s ease, box-shadow .16s ease, transform .16s ease; }
+    .quick-card:hover { transform: translateY(-3px); border-color: #aebec9; box-shadow: var(--shadow); }
+    .quick-card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+    .quick-icon { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 7px; color: var(--blue); background: #eaf1f5; }
+    .quick-icon .icon { width: 22px; height: 22px; }
+    .quick-card:nth-child(2) .quick-icon { color: var(--red-dark); background: #fff0ef; }
+    .quick-card:nth-child(3) .quick-icon { color: #785d27; background: #f9f2e3; }
+    .quick-label { color: #72808c; font-size: .62rem; font-weight: 850; letter-spacing: .12em; text-transform: uppercase; }
+    .quick-card h3 { margin: 17px 0 6px; color: var(--navy); font-size: 1.13rem; letter-spacing: -.02em; }
+    .quick-card p { margin: 0; color: var(--muted); font-size: .8rem; }
+    .quick-arrow { position: absolute; right: 19px; bottom: 20px; color: var(--red-dark); }
+    .quick-arrow .icon { width: 18px; height: 18px; }
+
+    .resource-tools { display: grid; grid-template-columns: minmax(240px, 1fr) auto; gap: 14px; align-items: center; margin: 24px 0 13px; }
+    .search-box { position: relative; display: flex; align-items: center; }
+    .search-box .icon { position: absolute; left: 13px; width: 18px; height: 18px; color: #71818f; pointer-events: none; }
+    .search-box input { width: 100%; min-height: 45px; padding: 9px 14px 9px 41px; border: 1px solid #cfd9df; border-radius: 6px; color: var(--ink); background: #fff; outline: none; }
+    .search-box input::placeholder { color: #87939e; }
+    .search-box input:focus { border-color: #64819a; box-shadow: 0 0 0 3px rgba(53,98,127,.12); }
+    .filter-row { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 6px; }
+    .filter-button { min-height: 35px; padding: 6px 11px; border: 1px solid #d1dbe1; border-radius: 5px; color: #526271; background: #fff; font-size: .73rem; font-weight: 750; cursor: pointer; }
+    .filter-button:hover { border-color: #869eae; color: var(--navy); }
+    .filter-button[aria-pressed="true"] { border-color: var(--navy); color: #fff; background: var(--navy); }
+    .result-row { display: flex; justify-content: space-between; gap: 12px; margin: 0 0 12px; color: #74818d; font-size: .7rem; }
+    .result-row strong { color: #475968; }
+    .resource-grid { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 12px; }
+    .resource-card { display: flex; min-height: 218px; flex-direction: column; padding: 17px; border: 1px solid #dce3e7; border-radius: 7px; background: #fff; transition: border-color .16s ease, box-shadow .16s ease, transform .16s ease; }
+    .resource-card:hover { transform: translateY(-2px); border-color: #aebec9; box-shadow: 0 10px 25px rgba(20,40,58,.07); }
+    .resource-card[hidden] { display: none; }
+    .resource-card-head { display: flex; align-items: center; justify-content: space-between; gap: 9px; }
+    .resource-icon { width: 37px; height: 37px; display: grid; place-items: center; border-radius: 6px; color: var(--blue); background: #eaf1f5; }
+    .resource-icon .icon { width: 20px; height: 20px; }
+    .resource-card[data-category="kontakt"] .resource-icon { color: var(--red-dark); background: #fff0ef; }
+    .resource-card[data-category="info"] .resource-icon { color: #42644e; background: #ebf2ed; }
+    .resource-card-tag { color: #73818d; font-size: .58rem; font-weight: 850; letter-spacing: .09em; text-transform: uppercase; text-align: right; }
+    .resource-card h3 { margin: 14px 0 5px; color: var(--navy); font-size: .96rem; letter-spacing: -.015em; line-height: 1.3; }
+    .resource-card p { margin: 0; color: var(--muted); font-size: .75rem; line-height: 1.55; }
+    .resource-link { display: inline-flex; align-items: center; gap: 6px; width: fit-content; margin-top: auto; padding-top: 14px; color: var(--red-dark); font-size: .73rem; font-weight: 850; text-decoration: none; }
+    .resource-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .resource-link .icon { width: 14px; height: 14px; }
+    .empty-state { margin: 14px 0 0; padding: 23px; border: 1px dashed #b9c6cf; border-radius: 7px; color: var(--muted); background: rgba(255,255,255,.65); text-align: center; font-size: .84rem; }
+    .empty-state[hidden] { display: none; }
+
+    .az-section { background: #fff; border-bottom: 1px solid #e4e9ec; }
+    .az-shell { overflow: hidden; border: 1px solid #dce3e7; border-radius: 8px; background: #fff; }
+    .az-summary { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 21px; background: #f8fafb; }
+    .az-summary-copy { max-width: 780px; }
+    .az-summary h3 { margin: 0; color: var(--navy); font-size: 1.16rem; letter-spacing: -.02em; }
+    .az-summary p { margin: 7px 0 0; color: var(--muted); font-size: .78rem; }
+    .az-open-button { flex: 0 0 auto; white-space: nowrap; }
+    .az-intro-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 13px; }
+    .az-intro-link { display: inline-flex; align-items: center; gap: 6px; padding: 7px 10px; border: 1px solid #d6e0e5; border-radius: 5px; color: #315d7d; background: #fff; font-size: .7rem; font-weight: 800; text-decoration: none; }
+    .az-intro-link:hover { border-color: #98acba; color: var(--red-dark); }
+    .az-intro-link .icon { width: 14px; height: 14px; }
+    .az-content { padding: 17px 20px 20px; border-top: 1px solid #e1e7eb; }
+    .az-content[hidden] { display: none; }
+    .az-controls { display: grid; grid-template-columns: minmax(220px,1fr) auto; align-items: center; gap: 13px; }
+    .az-count { margin: 0; color: #6c7b88; font-size: .72rem; text-align: right; }
+    .az-count strong { color: var(--navy); }
+    .az-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; margin-top: 13px; }
+    .az-entry { min-width: 0; border: 1px solid #e0e6ea; border-radius: 6px; background: #fff; transition: border-color .15s ease, box-shadow .15s ease; }
+    .az-entry:hover { border-color: #afbfca; box-shadow: 0 6px 16px rgba(20,40,58,.06); }
+    .az-entry a { display: flex; align-items: flex-start; gap: 9px; min-height: 75px; padding: 10px; color: inherit; text-decoration: none; }
+    .az-letter { flex: 0 0 auto; width: 25px; height: 25px; display: grid; place-items: center; border-radius: 5px; color: #315d7d; background: #eaf1f5; font-size: .68rem; font-weight: 900; }
+    .az-entry-copy { min-width: 0; flex: 1; }
+    .az-entry-title { display: -webkit-box; overflow: hidden; color: var(--navy); font-size: .72rem; font-weight: 780; line-height: 1.42; -webkit-box-orient: vertical; -webkit-line-clamp: 2; }
+    .az-entry-host { display: block; overflow: hidden; margin-top: 4px; color: #83909b; font-size: .6rem; text-overflow: ellipsis; white-space: nowrap; }
+    .az-entry-external { flex: 0 0 auto; width: 13px; height: 13px; margin: 2px 0 0 auto; color: #85929d; }
+    .az-empty, .az-error { margin: 15px 0 0; padding: 15px; border-radius: 6px; color: #657585; background: #f3f6f7; font-size: .78rem; }
+    .az-error { color: #7c3138; background: #fff3f2; }
+    .az-empty[hidden], .az-error[hidden] { display: none; }
+    .az-actions { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 14px; }
+    .az-progress { margin: 0; color: #788693; font-size: .69rem; }
+    .az-more[hidden] { display: none; }
+    .az-source-note { margin: 11px 0 0; color: #74818d; font-size: .68rem; }
+    .az-source-note a { color: #315d7d; font-weight: 750; text-underline-offset: 3px; }
+
+    .social-section { padding: 61px 0; background: #fff; }
+    .social-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; }
+    .social-link { display: flex; align-items: center; gap: 12px; min-height: 72px; padding: 12px; border: 1px solid #dce3e7; border-radius: 7px; color: var(--ink); background: #fff; text-decoration: none; transition: border-color .16s ease, box-shadow .16s ease, transform .16s ease; }
+    .social-link:hover { transform: translateY(-2px); border-color: #aebec9; box-shadow: 0 8px 20px rgba(20,40,58,.07); }
+    .social-icon { flex: 0 0 auto; width: 39px; height: 39px; display: grid; place-items: center; border-radius: 7px; color: #fff; background: var(--navy); }
+    .social-icon .icon { width: 20px; height: 20px; fill: currentColor; stroke: none; }
+    .social-icon--facebook { background: #1877f2; }
+    .social-icon--instagram { background: #c13584; }
+    .social-icon--x { background: #111820; }
+    .social-icon--youtube { background: #e62117; }
+    .social-icon--tiktok { background: #101820; }
+    .social-icon--linkedin { background: #0a66c2; }
+    .social-label { display: grid; min-width: 0; line-height: 1.35; }
+    .social-label strong { color: var(--navy); font-size: .82rem; }
+    .social-label small { overflow: hidden; color: #758391; font-size: .69rem; text-overflow: ellipsis; white-space: nowrap; }
+    .social-external { width: 14px; height: 14px; flex: 0 0 auto; margin-left: auto; color: #82909c; }
+    .source-note { margin: 12px 0 0; color: #758391; font-size: .68rem; }
+    .about-section { padding: 42px 0; background: #f3f6f7; border-top: 1px solid #e2e8eb; }
+    .about-inner { display: grid; grid-template-columns: 1fr 1.6fr; gap: 25px; align-items: start; }
+    .about-inner h2 { margin: 0; color: var(--navy); font-size: 1.32rem; letter-spacing: -.03em; }
+    .about-copy { margin: 0; color: #596a78; font-size: .78rem; }
+    .about-copy strong { color: var(--ink); }
+    .footer { padding: 20px 0; color: #d5dee5; background: #102236; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+    .footer-brand { display: flex; align-items: center; gap: 9px; }
+    .footer-brand .brand-mark { width: 32px; height: 32px; border-radius: 7px; background: #294962; font-size: .68rem; }
+    .footer-brand span:last-child { display: grid; line-height: 1.3; }
+    .footer-brand strong { color: #fff; font-size: .7rem; letter-spacing: .07em; }
+    .footer-brand small { color: #b2c0cb; font-size: .62rem; }
+    .footer-links { display: flex; align-items: center; flex-wrap: wrap; gap: 11px 17px; }
+    .footer-links a, .footer-share { padding: 0; border: 0; color: #e4ebf0; background: none; font: inherit; font-size: .68rem; text-decoration: none; cursor: pointer; }
+    .footer-links a:hover, .footer-share:hover { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+
+    @media (max-width: 980px) {
+      .main-nav { gap: 14px; }
+      .main-nav a { font-size: .76rem; }
+      .resource-tools { grid-template-columns: 1fr; }
+      .filter-row { justify-content: flex-start; }
+      .resource-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+      .az-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    }
+    @media (max-width: 760px) {
+      .container { width: min(var(--max), calc(100% - 30px)); }
+      .topline-inner { min-height: 34px; font-size: .66rem; }
+      .header-inner { min-height: 68px; gap: 9px; }
+      .brand-mark { width: 38px; height: 38px; }
+      .brand-copy strong { font-size: .78rem; }
+      .brand-copy small { font-size: .56rem; }
+      .menu-toggle { display: inline-flex; }
+      .main-nav { position: absolute; top: 100%; right: 0; left: 0; display: none; align-items: stretch; flex-direction: column; gap: 0; padding: 7px 15px 13px; border-bottom: 1px solid #dce3e7; background: #fff; box-shadow: 0 10px 18px rgba(20,40,58,.08); }
+      .main-nav.is-open { display: flex; }
+      .main-nav a { padding: 11px 5px; border-bottom: 1px solid #eef1f3; font-size: .85rem; }
+      .main-nav a:last-child { border-bottom: 0; }
+      .header-actions .button { min-height: 38px; padding: 7px 9px; font-size: .72rem; }
+      .header-actions .button .icon { width: 16px; height: 16px; }
+      .hero { padding: 32px 0 39px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 24px; }
+      .hero h1 { font-size: clamp(2.3rem, 9vw, 3.25rem); }
+      .hero-intro { margin-top: 13px; font-size: .91rem; }
+      .hero-panel { min-height: 245px; }
+      .section { padding: 45px 0; }
+      .section-heading { align-items: flex-start; flex-direction: column; gap: 10px; margin-bottom: 18px; }
+      .quick-grid { grid-template-columns: 1fr; }
+      .quick-card { min-height: 164px; }
+      .resource-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+      .az-summary { align-items: flex-start; flex-direction: column; gap: 14px; }
+      .az-controls { grid-template-columns: 1fr; }
+      .az-count { text-align: left; }
+      .az-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+      .social-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+      .about-inner { grid-template-columns: 1fr; gap: 10px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
+    }
+    @media (max-width: 480px) {
+      .topline-inner { align-items: flex-start; flex-direction: column; justify-content: center; gap: 2px; padding-block: 6px; }
+      .topline-label { font-size: .63rem; }
+      .topline a { margin-left: 16px; font-size: .63rem; }
+      .brand-copy small { display: none; }
+      .header-actions { gap: 6px; }
+      .header-actions .button--outline span, .menu-toggle span { display: none; }
+      .header-actions .button--outline, .menu-toggle { width: 38px; min-width: 38px; padding: 7px; }
+      .header-actions .button--red { display: none; }
+      .disclaimer { align-items: flex-start; padding: 10px; font-size: .72rem; }
+      .breadcrumb { margin-bottom: 16px; }
+      .hero h1 { font-size: 2.28rem; }
+      .hero-buttons { align-items: stretch; flex-direction: column; }
+      .hero-buttons .button { width: 100%; }
+      .hero-panel { min-height: 232px; padding: 20px; }
+      .emergency-number strong { font-size: 4.5rem; }
+      .panel-foot { right: 13px; bottom: 10px; font-size: .57rem; }
+      .resource-grid { grid-template-columns: 1fr; }
+      .resource-card { min-height: 190px; }
+      .filter-row { gap: 5px; }
+      .filter-button { min-height: 33px; padding: 5px 8px; font-size: .68rem; }
+      .result-row { flex-direction: column; gap: 2px; }
+      .social-grid { grid-template-columns: 1fr; }
+      .az-summary { padding: 15px; }
+      .az-content { padding: 14px; }
+      .az-grid { grid-template-columns: 1fr; }
+      .az-actions { align-items: stretch; flex-direction: column; }
+      .az-more { width: 100%; }
+      .az-open-button { width: 100%; }
+      .footer-links { gap: 9px 13px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+    }
+  </style>
+</head>
+<body>
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-warning" viewBox="0 0 24 24"><path d="M12 3 2.8 20h18.4L12 3Z"/><path d="M12 9v5m0 3h.01"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6m-1-5-9 9"/><path d="M18 13v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><path d="M3 20.5h18M5.5 20V9l6.5-5 6.5 5v11M9 20v-5h6v5"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3.5" y="7" width="17" height="13" rx="2"/><path d="M8 7V5.5A1.5 1.5 0 0 1 9.5 4h5A1.5 1.5 0 0 1 16 5.5V7M3.5 12h17M10 12v2h4v-2"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M7 3.5h3l1.2 4.1-2 1.6a15 15 0 0 0 5.6 5.6l1.6-2 4.1 1.2v3c0 1.1-.9 2-2 2C10 19 5 14 5 5.5c0-1.1.9-2 2-2Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+    <symbol id="i-news" viewBox="0 0 24 24"><path d="M4 5.5h13a2 2 0 0 1 2 2v12H6a2 2 0 0 1-2-2v-12Z"/><path d="M7 9h9M7 12h9M7 15h5M19 9h1a1 1 0 0 1 1 1v7a2.5 2.5 0 0 1-2.5 2.5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 20 6v5c0 5.1-3.4 8.1-8 10-4.6-1.9-8-4.9-8-10V6l8-3Z"/><path d="m8.5 12 2.2 2.2 4.8-4.8"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M5 5.5h14a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-7l-5 3v-3H5a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2Z"/><path d="M8 10h8M8 13h5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.2 4.2"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.6 6.6-3.9m-6.6 6.7 6.6 3.9"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.2 4.2L19 7"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path class="solid" d="M13.6 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.8-.1-1.7-.2-2.5-.2-2.5 0-4.2 1.5-4.2 4.3V10H7.4v3h2.8v8h3.4Z"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.3" y="3.3" width="17.4" height="17.4" rx="5" fill="none" stroke="currentColor" stroke-width="2.1"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="2.1"/><circle cx="17.7" cy="6.6" r="1.25"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path class="solid" d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-5-7.3L5.5 22H2.4l7.3-8.4L1.9 2h6.5l4.5 6.7L18.9 2Zm-1.1 17.9h1.7L7.4 4H5.6l12.2 15.9Z"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path class="solid" d="M23.2 7.1a3 3 0 0 0-2.1-2.2C19.2 4.4 12 4.4 12 4.4s-7.2 0-9.1.5A3 3 0 0 0 .8 7.1 31 31 0 0 0 .3 12a31 31 0 0 0 .5 4.9 3 3 0 0 0 2.1 2.2c1.9.5 9.1.5 9.1.5s7.2 0 9.1-.5a3 3 0 0 0 2.1-2.2 31 31 0 0 0 .5-4.9 31 31 0 0 0-.5-4.9ZM9.6 15.5v-7l6 3.5-6 3.5Z"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path class="solid" d="M19.8 7.6a7 7 0 0 1-4.2-1.4v8.1a6.2 6.2 0 1 1-5.4-6.1v3.3a2.9 2.9 0 1 0 2.1 2.8V2.2h3.3a4.2 4.2 0 0 0 4.2 4.2v1.2Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path class="solid" d="M5.2 8.6h3.2V19H5.2V8.6ZM6.8 3.5a1.9 1.9 0 1 1 0 3.8 1.9 1.9 0 0 1 0-3.8ZM10.5 8.6h3.1V10h.1a3.4 3.4 0 0 1 3.1-1.7c3.3 0 3.9 2.2 3.9 5V19h-3.2v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V19h-3.2V8.6Z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Zum Inhalt springen</a>
+  <div class="topline">
+    <div class="container topline-inner">
+      <span class="topline-label">Unabhängiges Linkverzeichnis</span>
+      <a href="https://www.berlin.de/polizei/" target="_blank" rel="noopener noreferrer">Offizielle Website der Polizei Berlin ↗</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#start" aria-label="Berlin Linkkompass – Startseite">
+        <span class="brand-mark" aria-hidden="true">BL</span>
+        <span class="brand-copy"><strong>BERLIN LINKKOMPASS</strong><small>Unabhängige Serviceübersicht</small></span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Hauptnavigation">
+        <a href="#schnellzugriff">Schnellzugriff</a>
+        <a href="#weitere-links">Weitere Anlaufstellen</a>
+        <a href="#sociale-medien">Social Media</a>
+        <a href="#ueber">Über diese Seite</a>
+      </nav>
+      <div class="header-actions">
+        <button class="button button--outline" id="share-button" type="button" aria-label="Website teilen">
+          <svg class="icon" aria-hidden="true"><use href="#i-share"/></svg><span>Teilen</span>
+        </button>
+        <a class="button button--red" href="https://www.berlin.de/polizei/" target="_blank" rel="noopener noreferrer" aria-label="Offizielle Website der Polizei Berlin öffnen">
+          <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg><span>Polizei Berlin</span>
+        </a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg><span>Menü</span>
+        </button>
+      </div>
+    </div>
+    <span class="share-status" id="share-status" aria-live="polite"></span>
+  </header>
+
+  <div class="disclaimer-wrap">
+    <div class="container">
+      <div class="disclaimer" role="note">
+        <svg class="icon" aria-hidden="true"><use href="#i-warning"/></svg>
+        <span><strong>Hinweis:</strong> Diese private Linksammlung ist nicht die offizielle Website der Polizei Berlin und wird nicht von ihr betrieben oder beauftragt.</span>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+    <section class="hero" id="start" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="breadcrumb">Startseite &nbsp;›&nbsp; Service &amp; Orientierung</p>
+        <div class="hero-grid">
+          <div>
+            <p class="hero-eyebrow">Wichtige Anlaufstellen</p>
+            <h1 id="hero-title">Polizei Berlin:<br><span>Links &amp; Kontakte</span></h1>
+            <p class="hero-intro">Finde schnell den passenden offiziellen Online-Service, Kontakt oder Informationskanal. Diese Seite bündelt hilfreiche Verweise – Anliegen werden direkt bei den zuständigen Stellen bearbeitet.</p>
+            <div class="hero-buttons">
+              <a class="button button--red" href="https://www.internetwache-polizei-berlin.de/" target="_blank" rel="noopener noreferrer">Zur Internetwache <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+              <a class="button button--outline" href="#schnellzugriff">Angebote ansehen <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            </div>
+            <div class="hero-trust">
+              <span><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg> Externe Behördenangebote</span>
+              <span>Links zuletzt geprüft: Dezember 2026</span>
+            </div>
+          </div>
+          <aside aria-label="Notrufhinweis">
+            <div class="hero-panel">
+              <div class="panel-top"><span>Polizei-Notruf</span><span class="emergency-badge">Im Notfall</span></div>
+              <div class="emergency-number"><strong>110</strong><span>Akute Gefahr?</span></div>
+              <p>Bei unmittelbarer Gefahr oder wenn sofortige polizeiliche Hilfe benötigt wird, direkt 110 wählen.</p>
+              <a class="button button--light" href="tel:110"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg> 110 anrufen</a>
+              <span class="panel-foot">Diese Website nimmt keine Notrufe entgegen.</span>
+            </div>
+            <div class="hero-warning"><svg class="icon" aria-hidden="true"><use href="#i-warning"/></svg><span>Keine Notrufannahme, Anzeigenaufnahme oder persönliche Beratung auf dieser Website.</span></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="schnellzugriff" aria-labelledby="quick-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-eyebrow">Schnellzugriff</p><h2 id="quick-title">Häufig gesuchte Angebote</h2><p>Die drei wichtigsten Einstiege – direkt bei der Polizei Berlin.</p></div>
+          <a class="view-all" href="#weitere-links">Alle Anlaufstellen <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="quick-grid">
+          <a class="quick-card" href="https://www.internetwache-polizei-berlin.de/" target="_blank" rel="noopener noreferrer">
+            <div class="quick-card-top"><span class="quick-icon"><svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg></span><span class="quick-label">Online-Service</span></div>
+            <h3>Internetwache</h3><p>Anzeige erstatten, Hinweise geben, Fragen stellen und weitere Anliegen online übermitteln.</p>
+            <span class="quick-arrow"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></span>
+          </a>
+          <a class="quick-card" href="https://www.berlin.de/polizei/" target="_blank" rel="noopener noreferrer">
+            <div class="quick-card-top"><span class="quick-icon"><svg class="icon" aria-hidden="true"><use href="#i-building"/></svg></span><span class="quick-label">Offizielles Portal</span></div>
+            <h3>Polizei Berlin</h3><p>Aktuelle Meldungen, Aufgaben, Dienststellen, Prävention und Serviceangebote.</p>
+            <span class="quick-arrow"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></span>
+          </a>
+          <a class="quick-card" href="https://110prozent.berlin.de/" target="_blank" rel="noopener noreferrer">
+            <div class="quick-card-top"><span class="quick-icon"><svg class="icon" aria-hidden="true"><use href="#i-briefcase"/></svg></span><span class="quick-label">Beruf &amp; Karriere</span></div>
+            <h3>110 Prozent Berlin</h3><p>Ausbildung, Studium und Einstiegsmöglichkeiten bei der Polizei Berlin entdecken.</p>
+            <span class="quick-arrow"><svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="weitere-links" aria-labelledby="resources-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-eyebrow">Service &amp; Information</p><h2 id="resources-title">Weitere Anlaufstellen</h2><p>Suche nach Kontakt, Meldungen oder Informationen. Die Zielseiten werden von den jeweiligen Behörden betrieben.</p></div>
+        </div>
+        <div class="resource-tools">
+          <label class="search-box"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input id="resource-search" type="search" autocomplete="off" placeholder="Suchen, z. B. Dienststelle oder Prävention …" aria-label="Weitere Anlaufstellen durchsuchen"></label>
+          <div class="filter-row" role="group" aria-label="Anlaufstellen filtern">
+            <button class="filter-button" type="button" data-filter="all" aria-pressed="true">Alle</button>
+            <button class="filter-button" type="button" data-filter="kontakt" aria-pressed="false">Kontakt</button>
+            <button class="filter-button" type="button" data-filter="info" aria-pressed="false">Information</button>
+            <button class="filter-button" type="button" data-filter="online" aria-pressed="false">Online</button>
+          </div>
+        </div>
+        <div class="result-row"><span id="result-count" aria-live="polite"><strong>30</strong> Angebote</span><span>Externe Seiten öffnen in einem neuen Tab.</span></div>
+        <div class="resource-grid" id="resource-grid">
+          <article class="resource-card" data-category="kontakt" data-search="notruf 110 polizei notfall akute gefahr dringend telefon">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span><span class="resource-card-tag">Notfall</span></div>
+            <h3>Hinweise zum Notruf 110</h3><p>Offizielle Informationen dazu, wann und wie der Polizei-Notruf erreichbar ist.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/service/so-erreichen-sie-uns/notruf/" target="_blank" rel="noopener noreferrer">Notruf-Informationen <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="kontakt" data-search="servicetelefon polizei berlin allgemeine fragen nicht dringend 030 4664 4664 öffnungszeiten">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></span><span class="resource-card-tag">Allgemeine Fragen</span></div>
+            <h3>Servicetelefon</h3><p>(030) 4664 4664 für allgemeine, nicht dringliche Fragen. Mo–Fr, 08:00–18:00 Uhr.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/service/so-erreichen-sie-uns/servicetelefon/" target="_blank" rel="noopener noreferrer">Kontakt &amp; Details <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="kontakt" data-search="dienststelle abschnitt polizeiwache adresse bezirk suchen berlin vor ort">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span><span class="resource-card-tag">Vor Ort</span></div>
+            <h3>Dienststellen finden</h3><p>Adressen und Erreichbarkeiten der Polizeiabschnitte und weiterer Dienststellen.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/service/so-erreichen-sie-uns/abschnittssuche/" target="_blank" rel="noopener noreferrer">Zur Abschnittssuche <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="kontakt" data-search="mobile wache standorte termine polizei berlin unterwegs kalender">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span><span class="resource-card-tag">Vor Ort</span></div>
+            <h3>Mobile Wachen</h3><p>Aktuelle Standorte und Zeiten der mobilen Wachen im Berliner Stadtgebiet.</p>
+            <a class="resource-link" href="https://www.berlin.de/land/kalender/?c=199" target="_blank" rel="noopener noreferrer">Standorte ansehen <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="info" data-search="polizeimeldungen presse aktuelle nachrichten fahndung berlin">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-news"/></svg></span><span class="resource-card-tag">Aktuelles</span></div>
+            <h3>Polizeimeldungen</h3><p>Pressemitteilungen und aktuelle Informationen der Polizei Berlin.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/polizeimeldungen/" target="_blank" rel="noopener noreferrer">Meldungen lesen <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="info" data-search="prävention einbruch diebstahl sicherheit schutz beratung tipps">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><span class="resource-card-tag">Sicherheit</span></div>
+            <h3>Prävention</h3><p>Hinweise und praktische Tipps, um sich vor verschiedenen Straftaten zu schützen.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/aufgaben/praevention/" target="_blank" rel="noopener noreferrer">Angebote ansehen <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="online" data-search="anonymes hinweisgebersystem hinweis lka vertraulich meldung">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span><span class="resource-card-tag">Online-Hinweis</span></div>
+            <h3>Anonymes Hinweisgebersystem</h3><p>Informationen zum Online-Angebot des Landeskriminalamts für Hinweise.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/dienststellen/landeskriminalamt/lka-7/anonymes-hinweisgebersystem-polizei-berlin-1037673.php" target="_blank" rel="noopener noreferrer">Informationen öffnen <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="online" data-search="ordnungsamt online öffentlicher raum mängel störung beschwerde bezirk berlin verwaltung">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-building"/></svg></span><span class="resource-card-tag">Berliner Verwaltung</span></div>
+            <h3>Ordnungsamt-Online</h3><p>Hinweise zu Missständen und Störungen im öffentlichen Raum an das Bezirksamt senden.</p>
+            <a class="resource-link" href="https://ordnungsamt.berlin.de/frontend/dynamic/#!meldungNeu" target="_blank" rel="noopener noreferrer">Zum Online-Portal <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="info" data-search="serviceübersicht servicethemen kontakt auto fahrrad bus veranstaltungen polizei berlin">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-building"/></svg></span><span class="resource-card-tag">Übersicht</span></div>
+            <h3>Alle Servicethemen</h3><p>Offizielle Übersichtsseite zu Kontakt, Mobilität, Veranstaltungen und weiteren Angeboten.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/service/" target="_blank" rel="noopener noreferrer">Serviceübersicht öffnen <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="info" data-search="auto fahrrad bus mobilität polizei verkehr kennzeichnung schwertransport">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span><span class="resource-card-tag">Mobilität</span></div>
+            <h3>Auto, Fahrrad &amp; Bus</h3><p>Sammelseite zu Fahrzeugen, Fahrradkennzeichnung, Buskontrollen und Schwertransporten.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/service/auto-fahrrad-bus/" target="_blank" rel="noopener noreferrer">Mobilitätsangebote <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="kontakt" data-search="auto wiederfinden abgeschleppt umgesetzt sichergestellt fahrzeug kennzeichen">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></span><span class="resource-card-tag">Fahrzeuge</span></div>
+            <h3>Auto wiederfinden</h3><p>Prüfen, ob ein nicht auffindbares Fahrzeug umgesetzt oder sichergestellt wurde.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/service/auto-fahrrad-bus/auto-wiederfinden/" target="_blank" rel="noopener noreferrer">Auskunft aufrufen <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="online" data-search="fahrrad e-bike vermisst verwahrt polizei funddatenbank anderes fahrzeug wiederfinden">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></span><span class="resource-card-tag">Fahrrad &amp; E-Bike</span></div>
+            <h3>Verwahrte Fahrräder suchen</h3><p>Suche nach Fahrrädern, E-Bikes und anderen Fahrzeugen, die bei der Polizei verwahrt werden.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/service/vermissen-sie-ihr-fahrrad/" target="_blank" rel="noopener noreferrer">Fahrrad-Datenbank <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="online" data-search="fundgegenstände schmuck kunst elektronik wem gehören sichergestellt verwahrt eigentum">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></span><span class="resource-card-tag">Fundgegenstände</span></div>
+            <h3>Wem gehören diese Gegenstände?</h3><p>Suche nach Schmuck, Kunst, Elektronik und anderen Gegenständen, die bei der Polizei verwahrt werden.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/service/wem-gehoeren-diese-gegenstaende/" target="_blank" rel="noopener noreferrer">Gegenstände ansehen <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="info" data-search="fahrradkennzeichnung aufkleber anhänger diebstahlschutz fahrrad polizei berlin">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><span class="resource-card-tag">Fahrrad-Service</span></div>
+            <h3>Fahrradkennzeichnung</h3><p>Informationen zum kostenlosen nummerierten Kennzeichnungsaufkleber für Fahrrad oder Anhänger.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/aufgaben/praevention/diebstahl-und-einbruch/artikel.358680.php" target="_blank" rel="noopener noreferrer">So funktioniert es <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="online" data-search="versammlung anmelden demonstration aufzug versammlungsbehörde internetwache berlin">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg></span><span class="resource-card-tag">Versammlungen</span></div>
+            <h3>Versammlungsbehörde</h3><p>Informationen zur Anmeldung und Durchführung von Versammlungen und Aufzügen in Berlin.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/service/versammlungsbehoerde/" target="_blank" rel="noopener noreferrer">Hinweise ansehen <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="info" data-search="waffenbehörde waffenrecht anträge anzeigen formulare merkblätter lka">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-doc"/></svg></span><span class="resource-card-tag">Fachstelle</span></div>
+            <h3>Waffenbehörde</h3><p>Offizielle Informationen zum Waffenrecht sowie zu Formularen und Merkblättern der Behörde.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/service/waffenbehoerde/" target="_blank" rel="noopener noreferrer">Waffenrecht &amp; Service <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="info" data-search="öffentliche zustellung bekanntmachung dokument polizei berlin zustellung">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-news"/></svg></span><span class="resource-card-tag">Bekanntmachungen</span></div>
+            <h3>Öffentliche Zustellungen</h3><p>Bekanntmachungen der Polizei Berlin. Bitte Hinweise und Fristen auf der Behördenseite beachten.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/service/oeffentliche-zustellung/" target="_blank" rel="noopener noreferrer">Zustellungen ansehen <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="info" data-search="veranstaltungen termine kalender polizei berlin prävention verkehrssicherheit">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-news"/></svg></span><span class="resource-card-tag">Termine</span></div>
+            <h3>Veranstaltungskalender</h3><p>Termine der Polizei Berlin – darunter Präventions- und Verkehrssicherheitsangebote.</p>
+            <a class="resource-link" href="https://www.berlin.de/land/kalender/?c=56" target="_blank" rel="noopener noreferrer">Kalender öffnen <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="info" data-search="zeugen gesucht mithilfe fahndung polizeimeldungen hinweise ermittlungen">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span><span class="resource-card-tag">Mithilfe</span></div>
+            <h3>Zeugen gesucht</h3><p>Öffentliche Zeugenaufrufe und aktuelle Fahndungen der Polizei Berlin.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/polizeimeldungen/zeugen-gesucht/" target="_blank" rel="noopener noreferrer">Zeugenaufrufe lesen <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="info" data-search="vermisste personen fahndung polizei berlin vermisstenmeldung">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></span><span class="resource-card-tag">Fahndung</span></div>
+            <h3>Vermisste Personen</h3><p>Aktuelle Öffentlichkeitsfahndungen nach vermissten Personen.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/polizeimeldungen/vermisste/" target="_blank" rel="noopener noreferrer">Fahndungen ansehen <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="info" data-search="sachfahndung gestohlene gegenstände kunstgegenstände eigentum polizeimeldungen">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></span><span class="resource-card-tag">Fahndung</span></div>
+            <h3>Sachfahndungen</h3><p>Fahndungsaufrufe zu gesuchten oder entwendeten Gegenständen.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/polizeimeldungen/sachfahndung/" target="_blank" rel="noopener noreferrer">Sachfahndungen öffnen <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="info" data-search="opferschutz hilfe beratungsstellen straftat gewalt unterstützung zeuge">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><span class="resource-card-tag">Hilfe &amp; Beratung</span></div>
+            <h3>Opferschutz und Hilfe</h3><p>Informationen für Betroffene sowie Hinweise auf Beratungs- und Unterstützungsangebote.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/aufgaben/opferschutz-opferschutzhilfe/" target="_blank" rel="noopener noreferrer">Hilfeangebote ansehen <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="info" data-search="präventionsangebote veranstaltungen beratung kinder jugendliche erwachsene senioren">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><span class="resource-card-tag">Prävention</span></div>
+            <h3>Präventionsangebote</h3><p>Beratungen und Veranstaltungen für verschiedene Altersgruppen und Themen.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/aufgaben/praevention/praeventionsangebote/" target="_blank" rel="noopener noreferrer">Angebote entdecken <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="info" data-search="betrug betrugsmaschen falsche polizei online telefon taschendiebstahl prävention">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><span class="resource-card-tag">Betrugsschutz</span></div>
+            <h3>Betrug erkennen</h3><p>Informationen zu Betrugsmaschen und Hinweisen, wie du dich davor schützen kannst.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/aufgaben/praevention/betrug/" target="_blank" rel="noopener noreferrer">Betrugsprävention <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="info" data-search="internetkriminalität cybercrime online betrug sicherheit internet datenklau">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><span class="resource-card-tag">Digital</span></div>
+            <h3>Internetkriminalität</h3><p>Hinweise zu Risiken im Netz, Online-Handel, Datenklau und digitaler Sicherheit.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/aufgaben/praevention/internetkriminalitaet/" target="_blank" rel="noopener noreferrer">Sicherheit im Netz <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="info" data-search="diebstahl einbruch taschendiebstahl trickdiebstahl eigentumsschutz fahrraddiebstahl">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><span class="resource-card-tag">Eigentumsschutz</span></div>
+            <h3>Diebstahl &amp; Einbruch</h3><p>Vorbeugung zu Einbruch, Taschendiebstahl, Trickdiebstahl und Fahrraddiebstahl.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/aufgaben/praevention/diebstahl-und-einbruch/" target="_blank" rel="noopener noreferrer">Schutz-Tipps öffnen <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="info" data-search="gewalt häusliche gewalt stalking aggression kinderschutz hilfe prävention">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span><span class="resource-card-tag">Hilfe &amp; Prävention</span></div>
+            <h3>Gewalt und häusliche Gewalt</h3><p>Informationen zu Gewalt, häuslicher Gewalt, Stalking und Unterstützungswegen.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/aufgaben/praevention/gewalt/" target="_blank" rel="noopener noreferrer">Informationen ansehen <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="info" data-search="hasskriminalität hate crime diskriminierung beratung antisemitismus lgbtiq meldung">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span><span class="resource-card-tag">Beratung</span></div>
+            <h3>Hasskriminalität</h3><p>Informationen, Ansprechstellen und Hinweise zu Beratungsangeboten.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/aufgaben/praevention/hasskriminalitaet/" target="_blank" rel="noopener noreferrer">Hilfe &amp; Infos <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="info" data-search="stay safe berlin sicherheit besucher touristinnen touristen berlin kriminialprävention englisch">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg></span><span class="resource-card-tag">Für Gäste</span></div>
+            <h3>Stay safe in Berlin</h3><p>Sicherheitshinweise der Polizei Berlin für Gäste und Besucherinnen und Besucher der Stadt.</p>
+            <a class="resource-link" href="https://www.berlin.de/polizei/aufgaben/praevention/artikel.1445589.php" target="_blank" rel="noopener noreferrer">Tipps für Berlin-Gäste <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="resource-card" data-category="info" data-search="themen a-z nützliche links stichwortsuche polizei berlin themenübersicht">
+            <div class="resource-card-head"><span class="resource-icon"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg></span><span class="resource-card-tag">Themenfinder</span></div>
+            <h3>Polizei Berlin A–Z</h3><p>Durchsuche das vollständige Stichwortverzeichnis mit 298 Themen und Verweisen.</p>
+            <a class="resource-link" href="#az-verzeichnis">A–Z-Verzeichnis öffnen <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </article>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>Keine passenden Angebote gefunden. Ändere den Suchbegriff oder setze den Filter zurück.</p>
+      </div>
+    </section>
+
+    <section class="section section--tint az-section" id="az-verzeichnis" aria-labelledby="az-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-eyebrow">Komplettes Stichwortverzeichnis</p><h2 id="az-title">Alle nützlichen Links von A–Z</h2><p>Die vollständige alphabetische Liste der verlinkten Themen von der Polizei-Berlin-Seite – mit Suche und schrittweisem Laden.</p></div>
+        </div>
+        <div class="az-shell">
+          <div class="az-summary">
+            <div class="az-summary-copy">
+              <h3>298 Einträge aus dem offiziellen A–Z-Verzeichnis</h3>
+              <p>Die lange Liste bleibt geschlossen, bis du sie öffnest. Danach erscheinen zunächst 12 Links; über „Mehr anzeigen“ kommen jeweils weitere 12 dazu. Die Einträge werden beim Öffnen nachgeladen.</p>
+              <div class="az-intro-links">
+                <a class="az-intro-link" href="https://service.berlin.de/" target="_blank" rel="noopener noreferrer">Service-Portal Berlin <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                <a class="az-intro-link" href="https://service.berlin.de/buergertelefon/" target="_blank" rel="noopener noreferrer">Bürgertelefon 115 <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                <a class="az-intro-link" href="tel:110">Notruf 110 <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg></a>
+              </div>
+            </div>
+            <button class="button button--red az-open-button" id="az-toggle" type="button" aria-expanded="false" aria-controls="az-content">A–Z öffnen (298)</button>
+          </div>
+          <div class="az-content" id="az-content" hidden>
+            <div class="az-controls">
+              <label class="search-box"><svg class="icon" aria-hidden="true"><use href="#i-search"/></svg><input id="az-search" type="search" autocomplete="off" placeholder="Stichwort suchen, z. B. Fahrrad oder Verkehr …" aria-label="Im A–Z-Verzeichnis suchen"></label>
+              <p class="az-count" id="az-count"><strong>298</strong> Stichworte werden beim Öffnen geladen.</p>
+            </div>
+            <div class="az-grid" id="az-grid" aria-live="polite"></div>
+            <p class="az-empty" id="az-empty" hidden>Keine passenden A–Z-Einträge gefunden. Ändere den Suchbegriff.</p>
+            <p class="az-error" id="az-error" hidden>Die A–Z-Liste konnte gerade nicht geladen werden. Du kannst sie direkt auf der <a href="https://www.berlin.de/polizei/allgemeine-seiten/artikel.40172.php" target="_blank" rel="noopener noreferrer">Originalseite öffnen</a>.</p>
+            <div class="az-actions">
+              <p class="az-progress" id="az-progress" aria-live="polite"></p>
+              <button class="button button--outline az-more" id="az-more" type="button" hidden>Mehr anzeigen</button>
+            </div>
+          </div>
+        </div>
+        <p class="az-source-note">Quelle: <a href="https://www.berlin.de/polizei/allgemeine-seiten/artikel.40172.php" target="_blank" rel="noopener noreferrer">Nützliche Links von A–Z auf Berlin.de ↗</a> · 298 Einträge übernommen, Stand 1. Dezember 2026. Die Zielseiten und ihre Inhalte werden von den jeweiligen Betreibern bereitgestellt.</p>
+      </div>
+    </section>
+
+    <section class="social-section" id="sociale-medien" aria-labelledby="social-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-eyebrow">Externe Kanäle</p><h2 id="social-title">Social Media der Polizei Berlin</h2><p>Direkte Links zu den öffentlichen Profilen. TikTok ist als Karrierekanal gekennzeichnet.</p></div>
+          <a class="view-all" href="https://www.berlin.de/polizei/beruf/polizist-polizistin-werden/" target="_blank" rel="noopener noreferrer">Quelle ansehen <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+        </div>
+        <div class="social-grid">
+          <a class="social-link" href="https://www.facebook.com/PolizeiBerlin" target="_blank" rel="noopener noreferrer"><span class="social-icon social-icon--facebook"><svg class="icon" aria-hidden="true"><use href="#i-facebook"/></svg></span><span class="social-label"><strong>Facebook</strong><small>PolizeiBerlin</small></span><svg class="icon social-external" aria-hidden="true"><use href="#i-external"/></svg></a>
+          <a class="social-link" href="https://www.instagram.com/polizeiberlin/" target="_blank" rel="noopener noreferrer"><span class="social-icon social-icon--instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"/></svg></span><span class="social-label"><strong>Instagram</strong><small>@polizeiberlin</small></span><svg class="icon social-external" aria-hidden="true"><use href="#i-external"/></svg></a>
+          <a class="social-link" href="https://x.com/polizeiberlin" target="_blank" rel="noopener noreferrer"><span class="social-icon social-icon--x"><svg class="icon" aria-hidden="true"><use href="#i-x"/></svg></span><span class="social-label"><strong>X</strong><small>@polizeiberlin</small></span><svg class="icon social-external" aria-hidden="true"><use href="#i-external"/></svg></a>
+          <a class="social-link" href="https://www.youtube.com/@PolizeiBerlin110" target="_blank" rel="noopener noreferrer"><span class="social-icon social-icon--youtube"><svg class="icon" aria-hidden="true"><use href="#i-youtube"/></svg></span><span class="social-label"><strong>YouTube</strong><small>@PolizeiBerlin110</small></span><svg class="icon social-external" aria-hidden="true"><use href="#i-external"/></svg></a>
+          <a class="social-link" href="https://www.tiktok.com/@polizeiberlin_karriere" target="_blank" rel="noopener noreferrer"><span class="social-icon social-icon--tiktok"><svg class="icon" aria-hidden="true"><use href="#i-tiktok"/></svg></span><span class="social-label"><strong>TikTok · Karriere</strong><small>@polizeiberlin_karriere</small></span><svg class="icon social-external" aria-hidden="true"><use href="#i-external"/></svg></a>
+          <a class="social-link" href="https://de.linkedin.com/company/polizeiberlin" target="_blank" rel="noopener noreferrer"><span class="social-icon social-icon--linkedin"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></span><span class="social-label"><strong>LinkedIn</strong><small>Polizei Berlin</small></span><svg class="icon social-external" aria-hidden="true"><use href="#i-external"/></svg></a>
+        </div>
+        <p class="source-note">Profile und Verweise können sich ändern. Vor dem Teilen bitte die Zielseiten direkt prüfen.</p>
+
+      </div>
+    </section>
+
+    <section class="about-section" id="ueber" aria-labelledby="about-title">
+      <div class="container about-inner">
+        <h2 id="about-title">Ein Wegweiser, keine Behörde.</h2>
+        <p class="about-copy"><strong>Berlin Linkkompass</strong> ist eine unabhängige private Linksammlung. Sie ist nicht Teil der Polizei Berlin und wird nicht von ihr betrieben, beauftragt oder autorisiert. Über diese Seite werden keine Notrufe, Anzeigen oder personenbezogenen Anliegen entgegengenommen. Bei akuter Gefahr bitte <strong>110</strong> wählen.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand"><span class="brand-mark" aria-hidden="true">BL</span><span><strong>BERLIN LINKKOMPASS</strong><small>Seitenbetreiber: J. Müller</small></span></div>
+        <div class="footer-links"><a href="https://www.berlin.de/polizei/" target="_blank" rel="noopener noreferrer">Offizielle Polizei-Website ↗</a><a href="#start">Nach oben ↑</a><button class="footer-share" id="footer-share" type="button">Seite teilen</button></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const searchInput = document.getElementById("resource-search");
+    const resourceCards = Array.from(document.querySelectorAll(".resource-card"));
+    const filterButtons = Array.from(document.querySelectorAll(".filter-button"));
+    const resultCount = document.getElementById("result-count");
+    const emptyState = document.getElementById("empty-state");
+    let activeFilter = "all";
+
+    function updateResources() {
+      const query = searchInput.value.trim().toLocaleLowerCase("de-DE");
+      let visible = 0;
+      resourceCards.forEach((card) => {
+        const matchesCategory = activeFilter === "all" || card.dataset.category === activeFilter;
+        const searchText = (card.innerText + " " + card.dataset.search).toLocaleLowerCase("de-DE");
+        const matchesText = query === "" || searchText.includes(query);
+        const show = matchesCategory && matchesText;
+        card.hidden = !show;
+        if (show) visible += 1;
+      });
+      resultCount.innerHTML = "<strong>" + visible + "</strong> " + (visible === 1 ? "Angebot" : "Angebote");
+      emptyState.hidden = visible !== 0;
+    }
+    searchInput.addEventListener("input", updateResources);
+    filterButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        activeFilter = button.dataset.filter;
+        filterButtons.forEach((other) => other.setAttribute("aria-pressed", String(other === button)));
+        updateResources();
+      });
+    });
+    updateResources();
+
+    // Das komplette A–Z-Dataset wird erst nach dem Öffnen nachgeladen.
+    const azToggle = document.getElementById("az-toggle");
+    const azContent = document.getElementById("az-content");
+    const azSearch = document.getElementById("az-search");
+    const azGrid = document.getElementById("az-grid");
+    const azCount = document.getElementById("az-count");
+    const azProgress = document.getElementById("az-progress");
+    const azMore = document.getElementById("az-more");
+    const azEmpty = document.getElementById("az-empty");
+    const azError = document.getElementById("az-error");
+    const AZ_PAGE_SIZE = 12;
+    let azItems = null;
+    let azShown = AZ_PAGE_SIZE;
+
+    function matchingAzItems() {
+      const query = azSearch.value.trim().toLocaleLowerCase("de-DE");
+      if (!Array.isArray(azItems)) return [];
+      if (!query) return azItems;
+      return azItems.filter((item) => (item.letter + " " + item.title + " " + item.url).toLocaleLowerCase("de-DE").includes(query));
+    }
+
+    function renderAzItems() {
+      const matches = matchingAzItems();
+      const visible = matches.slice(0, azShown);
+      azGrid.replaceChildren();
+      visible.forEach((item) => {
+        let parsedUrl;
+        try { parsedUrl = new URL(item.url); } catch { return; }
+        if (parsedUrl.protocol !== "https:" && parsedUrl.protocol !== "http:") return;
+
+        const card = document.createElement("article");
+        card.className = "az-entry";
+        const link = document.createElement("a");
+        link.href = parsedUrl.href;
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        const letter = document.createElement("span");
+        letter.className = "az-letter";
+        letter.textContent = item.letter;
+        const copy = document.createElement("span");
+        copy.className = "az-entry-copy";
+        const title = document.createElement("span");
+        title.className = "az-entry-title";
+        title.textContent = item.title;
+        const host = document.createElement("span");
+        host.className = "az-entry-host";
+        host.textContent = parsedUrl.hostname.replace(/^www\./, "");
+        copy.append(title, host);
+        const externalIcon = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+        externalIcon.setAttribute("class", "icon az-entry-external");
+        externalIcon.setAttribute("aria-hidden", "true");
+        const use = document.createElementNS("http://www.w3.org/2000/svg", "use");
+        use.setAttribute("href", "#i-external");
+        externalIcon.appendChild(use);
+        link.append(letter, copy, externalIcon);
+        card.appendChild(link);
+        azGrid.appendChild(card);
+      });
+
+      const shown = azGrid.children.length;
+      const query = azSearch.value.trim();
+      azCount.textContent = query ? `${matches.length} passende Einträge` : `${azItems.length} Einträge im A–Z-Verzeichnis`;
+      azProgress.textContent = matches.length ? `${shown} von ${matches.length} Einträgen angezeigt${query ? "" : " · weitere schrittweise laden"}.` : "";
+      azEmpty.hidden = matches.length !== 0;
+      azMore.hidden = shown >= matches.length;
+      if (!azMore.hidden) azMore.textContent = `Mehr anzeigen (${Math.min(AZ_PAGE_SIZE, matches.length - shown)} weitere)`;
+    }
+
+    async function openAzDirectory() {
+      azContent.hidden = false;
+      azToggle.setAttribute("aria-expanded", "true");
+      azToggle.disabled = true;
+      azToggle.textContent = azItems ? "Verzeichnis schließen" : "A–Z wird geladen …";
+      azError.hidden = true;
+      if (!azItems) {
+        try {
+          const response = await fetch("./az-links.json", { cache: "force-cache" });
+          if (!response.ok) throw new Error("A–Z-Datendatei nicht erreichbar");
+          const payload = await response.json();
+          if (!Array.isArray(payload.items)) throw new Error("A–Z-Daten haben ein ungültiges Format");
+          azItems = payload.items;
+        } catch (error) {
+          azError.hidden = false;
+          azToggle.textContent = "Erneut versuchen";
+          azToggle.disabled = false;
+          return;
+        }
+      }
+      azShown = AZ_PAGE_SIZE;
+      azSearch.value = "";
+      renderAzItems();
+      azToggle.textContent = "Verzeichnis schließen";
+      azToggle.disabled = false;
+    }
+
+    azToggle.addEventListener("click", async () => {
+      if (azContent.hidden || !azItems) {
+        await openAzDirectory();
+      } else {
+        azContent.hidden = true;
+        azToggle.setAttribute("aria-expanded", "false");
+        azToggle.textContent = "A–Z öffnen (298)";
+      }
+    });
+    azSearch.addEventListener("input", () => {
+      azShown = AZ_PAGE_SIZE;
+      renderAzItems();
+    });
+    azMore.addEventListener("click", () => {
+      azShown += AZ_PAGE_SIZE;
+      renderAzItems();
+    });
+
+    const menuToggle = document.getElementById("menu-toggle");
+    const mainNav = document.getElementById("main-nav");
+    menuToggle.addEventListener("click", () => {
+      const open = menuToggle.getAttribute("aria-expanded") !== "true";
+      menuToggle.setAttribute("aria-expanded", String(open));
+      mainNav.classList.toggle("is-open", open);
+      menuToggle.querySelector("use").setAttribute("href", open ? "#i-close" : "#i-menu");
+    });
+    mainNav.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => {
+      menuToggle.setAttribute("aria-expanded", "false");
+      mainNav.classList.remove("is-open");
+      menuToggle.querySelector("use").setAttribute("href", "#i-menu");
+    }));
+
+    const shareStatus = document.getElementById("share-status");
+    const shareButtons = [document.getElementById("share-button"), document.getElementById("footer-share")];
+    const shareTitle = document.querySelector('meta[property="og:title"]').content;
+    const shareText = document.querySelector('meta[property="og:description"]').content;
+    async function sharePage() {
+      const shareData = { title: shareTitle, text: shareText, url: window.location.href };
+      try {
+        if (navigator.share) {
+          await navigator.share(shareData);
+          shareStatus.textContent = "Teilen-Menü geöffnet.";
+        } else if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(window.location.href);
+          shareStatus.textContent = "Link in die Zwischenablage kopiert.";
+        } else {
+          window.prompt("Kopiere den Link zum Berlin Linkkompass:", window.location.href);
+          shareStatus.textContent = "Link zum Kopieren angezeigt.";
+        }
+      } catch (error) {
+        if (error.name !== "AbortError") shareStatus.textContent = "Teilen war nicht möglich. Kopiere die URL aus der Adresszeile.";
+      }
+    }
+    shareButtons.forEach((button) => button.addEventListener("click", sharePage));
+  </script>
+</body>
+</html>
